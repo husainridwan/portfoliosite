@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://husainridwan.pages.dev/sitemap.xml
