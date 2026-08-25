@@ -28,42 +28,6 @@ Nothing, more or less, and that's deliberate:
 | Dependencies | None |
 
 
-### Structure
-
-.
-├── index.html      the whole site
-├── og-card.png     1200×630 preview image for link shares
-├── cv/             downloadable CV
-├── images/         screenshots for case studies
-├── robots.txt
-└── sitemap.xml
-
-Featured work
-
-┌────────────────────────┬────────────────────────────────────────────────────┬─────────────────┐
-│        Project         │                   What it found                    │    Links to     │
-├────────────────────────┼────────────────────────────────────────────────────┼─────────────────┤
-│ Nigeria Electricity    │ ₦2.0T of ₦7.8T billed is never collected; metering │ Live Power BI   │
-│ Grid Analytics         │  beats new generation as the first fix             │ dashboard       │
-├────────────────────────┼────────────────────────────────────────────────────┼─────────────────┤
-│ Credit Scoring         │ First-time borrowers default ~8× as often as       │ Live Streamlit  │
-│ Application            │ returning ones, which a pooled model was averaging │ app             │
-│                        │  away                                              │                 │
-├────────────────────────┼────────────────────────────────────────────────────┼─────────────────┤
-│ EnergiPredict          │ HVAC load prediction for large halls, five models  │ API             │
-│                        │ compared                                           │                 │
-├────────────────────────┼────────────────────────────────────────────────────┼─────────────────┤
-│ Orchestrated ETL       │ Zillow API through to Redshift on a schedule       │ Medium          │
-│ Pipeline               │                                                    │                 │
-├────────────────────────┼────────────────────────────────────────────────────┼─────────────────┤
-│ Fraud Detection API    │ Transaction scoring behind an endpoint, plus the   │ API             │
-│                        │ leakage checks behind the headline score           │                 │
-├────────────────────────┼────────────────────────────────────────────────────┼─────────────────┤
-│ Lagos Rent Predictor   │ Rent estimation from listing collection through to │ GitHub          │
-│                        │  a queryable model                                 │                 │
-└────────────────────────┴────────────────────────────────────────────────────┴─────────────────┘
-
-
 ### Contact
 
 Ridwanllah Husain · Lagos, Nigeria
