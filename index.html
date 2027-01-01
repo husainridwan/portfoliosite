@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Ridwanllah Husain — Data Analyst &amp; Analytics Engineer</title>
-<meta name="description" content="Data analyst and analytics engineer in Lagos, Nigeria. I build the data layer underneath a business and the reporting that runs on it — warehouses, dashboards, pipelines and predictive models.">
+<meta name="description" content="Data analyst and analytics engineer in Lagos, Nigeria. Data pipelines, data models and dashboards: SQL, Python, Power BI, dbt and Airflow.">
 <meta name="author" content="Ridwanllah Husain">
 <link rel="canonical" href="https://husainridwan.pages.dev/">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ridwanllah Husain — Data Analyst &amp; Analytics Engineer">
-<meta property="og:description" content="I build the data layer underneath a business, then the reporting that runs on it. Selected work in energy, credit risk and data engineering.">
+<meta property="og:description" content="Selected work in energy, credit risk and data engineering.">
 <meta property="og:url" content="https://husainridwan.pages.dev/">
 <meta property="og:image" content="https://husainridwan.pages.dev/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ridwanllah Husain — Data Analyst &amp; Analytics Engineer">
-<meta name="twitter:description" content="I build the data layer underneath a business, then the reporting that runs on it.">
+<meta name="twitter:description" content="Selected work in energy, credit risk and data engineering.">
 <meta name="twitter:image" content="https://husainridwan.pages.dev/og-card.png">
 
 <meta name="theme-color" content="#161E19">
@@ -155,7 +155,9 @@ h1 .l2{
 .dashes i:nth-child(2){width:62px;}
 .dashes i:nth-child(3){width:38px;}
 .stackline{padding:9px 22px;border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);font-family:var(--mono);font-size:10px;color:var(--dim);white-space:nowrap;overflow-x:auto;}
-.stackline b{color:var(--gold);font-weight:400;}
+.stackline{display:flex;align-items:center;gap:14px;}
+.stackline img{width:18px;height:18px;flex:none;display:block;}
+.stackline i{flex:none;min-width:18px;height:18px;padding:0 3px;border-radius:3px;display:grid;place-items:center;font-style:normal;font-size:8px;font-weight:500;color:#12180F;}
 .card-bd{padding:19px 22px 22px;display:flex;flex-direction:column;gap:11px;flex:1;}
 .cat-row{display:flex;align-items:center;justify-content:space-between;gap:10px;}
 .cat{font-family:var(--mono);font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);}
@@ -166,16 +168,9 @@ h1 .l2{
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:6px;}
 .tag{font-family:var(--mono);font-size:10px;padding:4px 9px;border-radius:3px;border:1px solid var(--border);color:#A6A79C;background:rgba(237,230,213,.02);}
 
-.skills-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;}
-.sk-h{font-family:var(--serif);font-weight:500;font-size:33px;color:var(--cream);margin:0 0 24px;}
-.excel{display:grid;grid-template-columns:1fr 1fr;gap:13px;}
-.ex{border:1px solid var(--border);border-radius:4px;padding:15px 16px 18px;background:rgba(237,230,213,.014);transition:border-color .22s,transform .22s;}
-.ex:hover{border-color:var(--gold-dim);transform:translateY(-2px);}
-.ex-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;}
-.ex-n{font-family:var(--mono);font-size:10.5px;color:var(--gold);}
-.ex-p{font-size:13px;color:var(--dim);}
-.ex h4{font-family:var(--serif);font-weight:500;font-size:17px;margin:0;color:var(--cream);line-height:1.26;}
-.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,96px),1fr));gap:9px;}
+.skills-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px 46px;}
+.sk-h{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--cream);margin:0 0 12px;}
+.stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,132px),1fr));gap:9px;}
 .chip{display:flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:4px;padding:9px 10px;background:rgba(237,230,213,.014);transition:border-color .2s,transform .2s;}
 .chip:hover{border-color:var(--gold-dim);transform:translateY(-2px);}
 .chip i{width:17px;height:17px;border-radius:3px;flex:none;display:grid;place-items:center;font-family:var(--mono);font-size:8px;font-weight:500;color:#12180F;font-style:normal;}
@@ -209,7 +204,6 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
   .pill nav a{font-size:12px;}
   section{padding:70px 0;}
   .hero{padding:128px 0 70px;}
-  .excel{grid-template-columns:1fr;}
   .row-hd{grid-template-columns:32px minmax(0,1fr) 22px;}
   .row-bd p{padding-left:44px;}
 }
@@ -251,13 +245,13 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
           <span class="l1">Ridwanllah</span>
           <span class="l2">Husain</span>
         </h1>
-        <p class="lead">I build the data layer underneath a business, then the reporting that runs on it. Most of my work comes down to finding where value quietly goes missing, and what it would cost to stop it.</p>
+        <p class="lead">I build the data pipelines underneath a business and the dashboards that run on them.</p>
         <div class="btns">
           <a class="btn btn-gold" href="#projects">View Projects <span class="arw">&rarr;</span></a>
           <a class="btn btn-ghost" href="#contact">Let's Talk</a>
           <a class="btn btn-ghost" href="cv/Ridwanllah_Husain_Resume.pdf" download>Download CV</a>
         </div>
-        <span class="avail"><i></i> Available for new projects</span>
+        <span class="avail"><i></i> Open to data and analytics work</span>
       </div>
       <div class="art" aria-hidden="true">
         <svg viewBox="0 0 262 336" font-family="'JetBrains Mono',ui-monospace,monospace">
@@ -282,7 +276,7 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
           <text x="122" y="226" font-size="7.5" fill="#D9A43B" opacity=".32">.fillna(0)</text>
 
           <!-- statistics -->
-          <text x="86"  y="258" font-size="16"  fill="#EDE6D5" opacity=".95">r&#178; = 0.92</text>
+          <text x="86"  y="258" font-size="16"  fill="#EDE6D5" opacity=".95">r = 0.84</text>
           <text x="14"  y="252" font-size="11"  fill="#D9A43B" opacity=".78">p &lt; 0.05</text>
           <text x="96"  y="278" font-size="10"  fill="#D9A43B" opacity=".66">&#931;(x &#8722; &#956;)&#178;</text>
           <text x="14"  y="278" font-size="8.5" fill="#D9A43B" opacity=".48">&#963; = 2.91</text>
@@ -309,9 +303,9 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
     <div class="about-grid">
       <h2 class="big">I turn messy data into numbers a team can actually decide on.</h2>
       <div class="about-copy">
-        <p>I'm a data analyst and analytics engineer, and I work the whole way through a problem: getting data out of the systems it's stuck in, shaping it into something you can trust, then building the reports and dashboards a team checks every week. Most of the value sits in that middle part, where a number either survives being questioned or it doesn't.</p>
-        <p>I studied electrical engineering, so I usually want the reason behind a number rather than just the correlation, and I'll tell you where an analysis stops being reliable before anyone builds a decision on it. The pipelines matter for the same reason: scheduled ETL, a warehouse designed in SQL, loads that are safe to rerun, and checks that catch bad data before it reaches a report.</p>
-        <p class="about-note"><b>Available now</b> for full-time analytics roles and freelance work: dashboard builds, one-off analyses, predictive models, and pipeline setup for teams that don't need a full-time data hire yet.</p>
+        <p>Data analyst and analytics engineer. I build the pipelines that clean and combine data, work out why a metric moved, and report it in dashboards teams act on.</p>
+        <p>SQL, Python and Power BI, with dbt, Airflow and Prefect for the pipelines. Electrical and electronics engineering, University of Lagos.</p>
+        <p class="about-note"><b>Open to</b> data analyst and analytics engineering work, including freelance dashboards and pipelines.</p>
         <a class="gold-link" href="#projects">See how that looks in practice <span class="arw">&rarr;</span></a>
       </div>
     </div>
@@ -325,23 +319,23 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
     <div class="rows" data-accordion>
       <div class="row open">
         <button class="row-hd" aria-expanded="true"><span class="row-n">01</span><span class="row-t">Data Analysis &amp; Reporting</span><span class="row-x">+</span></button>
-        <div class="row-bd"><div><p>Exploratory work, segmentation, cohort breakdowns and the recurring reports a team runs on. You get the numbers, the reasoning behind them, and a straight answer on what they do and don't tell you.</p></div></div>
+        <div class="row-bd"><div><p>Exploratory analysis, segmentation, cohort breakdowns and recurring reports, with clear notes on what the numbers can and cannot support.</p></div></div>
       </div>
       <div class="row">
         <button class="row-hd" aria-expanded="false"><span class="row-n">02</span><span class="row-t">Dashboards &amp; BI</span><span class="row-x">+</span></button>
-        <div class="row-bd"><div><p>Interactive dashboards in Power BI, plus lighter app interfaces where a full dashboard would be overkill. Built around the questions people already ask, so they can find answers without coming through me.</p></div></div>
+        <div class="row-bd"><div><p>Power BI and Metabase dashboards, or a light app where a dashboard is more than the job needs.</p></div></div>
       </div>
       <div class="row">
         <button class="row-hd" aria-expanded="false"><span class="row-n">03</span><span class="row-t">Analytics Engineering</span><span class="row-x">+</span></button>
-        <div class="row-bd"><div><p>Data modelled properly: clean tables, a sensible grain, and metric definitions written down. This is the layer that keeps every report consistent instead of each one quietly telling a different story.</p></div></div>
+        <div class="row-bd"><div><p>Clean tables at a clear grain, with metric definitions written down so every report agrees.</p></div></div>
       </div>
       <div class="row">
         <button class="row-hd" aria-expanded="false"><span class="row-n">04</span><span class="row-t">Data Pipelines &amp; ETL</span><span class="row-x">+</span></button>
-        <div class="row-bd"><div><p>Scheduled pipelines with retries, backfills and quality checks built in. When something breaks you hear about it that day, rather than finding out from a wrong number a week later.</p></div></div>
+        <div class="row-bd"><div><p>Scheduled pipelines with retries, backfills, quality checks and failure alerts.</p></div></div>
       </div>
       <div class="row">
         <button class="row-hd" aria-expanded="false"><span class="row-n">05</span><span class="row-t">Machine Learning &amp; Prediction</span><span class="row-x">+</span></button>
-        <div class="row-bd"><div><p>Classification, scoring and forecasting models, tested on data the model hasn't seen and calibrated so the probabilities mean something. Handed over with a plain read on how well it performs and where it falls down.</p></div></div>
+        <div class="row-bd"><div><p>Classification, scoring and forecasting models, tested on unseen data and handed over with their limits stated.</p></div></div>
       </div>
     </div>
   </div>
@@ -358,29 +352,29 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
 
       <a class="card wide" href="https://husainridwan.github.io/air-quality-court/" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">AQ</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; Python &middot; DuckDB &middot; dbt &middot; GitHub Actions</span>
+        <span class="stackline"><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><i title="SQL" style="background:#E38C00;">SQL</i><img title="DuckDB" alt="DuckDB" src="https://cdn.simpleicons.org/duckdb/FFF000" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Dd',title:this.title,style:'background:#FFF000'}))"><img title="dbt" alt="dbt" src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27%23FF694B%27%3E%3Cpath%20d%3D%27M17.9004%209.3763a8.1488%208.1488%200%200%200-3.0421-3.1206l1.7708.8385a10.2874%2010.2874%200%200%201%203.74%203.0007l3.234-5.9295a2.8546%202.8546%200%200%200-.0611-2.9604C22.7566.0371%2021.2112-.3409%2019.9754.3327l-5.8749%203.2101a4.3612%204.3612%200%200%201-4.1761%200L4.1769.408a2.8545%202.8545%200%200%200-2.9592.0632c-1.1673.7853-1.5452%202.33-.8723%203.5655L3.55%209.9106a4.3612%204.3612%200%200%201%200%204.1772l-3.1272%205.743a2.86%202.86%200%200%200%20.085%202.9974c.794%201.1438%202.3225%201.5054%203.5448.8385l6.0581-3.3049a10.2877%2010.2877%200%200%201-3.0051-3.7454l-.8374-1.7708a8.148%208.148%200%200%200%203.1206%203.0421l10.5832%205.779c1.2213.666%202.7481.3055%203.5426-.8363a2.8699%202.8699%200%200%200%20.0796-3.0018L17.9004%209.3763zm3.3801-7.7351c.6022%200%201.0904.4882%201.0904%201.0904s-.4882%201.0904-1.0904%201.0904-1.0904-.4882-1.0904-1.0904.4882-1.0904%201.0904-1.0904zM2.7442%203.822c-.6022%200-1.0904-.4882-1.0904-1.0904s.4882-1.0904%201.0904-1.0904%201.0904.4882%201.0904%201.0904S3.3464%203.822%202.7442%203.822zm0%2018.5363c-.6022%200-1.0904-.4882-1.0904-1.0904%200-.6022.4882-1.0904%201.0904-1.0904s1.0904.4882%201.0904%201.0904c0%20.6022-.4882%201.0904-1.0904%201.0904zm10.3585-11.4489c-1.2008-.0035-2.177.9672-2.1805%202.1679a2.1738%202.1738%200%200%200%20.7052%201.6091c-1.4872-.2091-2.5234-1.5843-2.3142-3.0716.2091-1.4872%201.5843-2.5234%203.0716-2.3142a2.7194%202.7194%200%200%201%202.3142%202.3142%202.1623%202.1623%200%200%200-1.5963-.7054zm8.1778%2011.4489c-.6022%200-1.0904-.4882-1.0904-1.0904%200-.6022.4882-1.0904%201.0904-1.0904s1.0904.4882%201.0904%201.0904c0%20.6022-.4882%201.0904-1.0904%201.0904z%27/%3E%3C/svg%3E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'dbt',title:this.title,style:'background:#FF694B'}))"><img title="Airflow" alt="Airflow" src="https://cdn.simpleicons.org/apacheairflow/EDE6D5" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Af',title:this.title,style:'background:#017CEE'}))"><img title="Docker" alt="Docker" src="https://cdn.simpleicons.org/docker/2496ED" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Dk',title:this.title,style:'background:#2496ED'}))"><img title="GitHub Actions" alt="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/2088FF" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'GA',title:this.title,style:'background:#2088FF'}))"></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Data engineering &middot; Live site</span><span class="out">&#8599;</span></span>
           <h3>Air Quality Court</h3>
           <p>A daily pipeline that puts air pollution forecasts for 20 cities on trial against ground sensors. Bad readings are set aside with a reason, and the site only updates when the data tests pass. So far, repeating an earlier reading has come closer than the forecast.</p>
-          <span class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DuckDB</span><span class="tag">dbt</span><span class="tag">GitHub Actions</span></span>
+          <span class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DuckDB</span><span class="tag">dbt</span><span class="tag">Airflow</span><span class="tag">GitHub Actions</span></span>
         </span>
       </a>
 
       <a class="card" href="https://app.powerbi.com/view?r=eyJrIjoiMTgzNDBjZjAtMzhkOC00N2Y4LTg3OGQtMmIyODRjYjY4NTM2IiwidCI6ImFjYjY3YTYyLTRiOWQtNDhjZS04MmM0LTYyYjlmMjE2YjM5NyJ9" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">NG</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; SQL &middot; Python &middot; Power BI &middot; Supabase</span>
+        <span class="stackline"><i title="SQL" style="background:#E38C00;">SQL</i><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><img title="Supabase" alt="Supabase" src="https://cdn.simpleicons.org/supabase/3ECF8E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sb',title:this.title,style:'background:#3ECF8E'}))"><img title="Power BI" alt="Power BI" src="https://img.icons8.com/color/48/power-bi-2021.png" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'PBI',title:this.title,style:'background:#F2C811'}))"><i title="DAX" style="background:#F2C811;">DAX</i></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Energy &middot; Live dashboard</span><span class="out">&#8599;</span></span>
           <h3>Nigeria Electricity Grid Analytics</h3>
-          <p>Every stage of the chain on one grain, from generation through to cash collected. &#8358;2.0 trillion of the &#8358;7.8 trillion billed never comes in, and the simulation puts metering ahead of new generation as the first fix.</p>
+          <p>Generation through to cash collected, in one model. &#8358;2.0 trillion of the &#8358;7.8 trillion billed never comes in, and the simulation puts metering ahead of new generation as the first fix.</p>
           <span class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Supabase</span></span>
         </span>
       </a>
 
       <a class="card" href="https://defaultpredictorapp.streamlit.app" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">CS</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; Python &middot; Machine Learning &middot; SQL</span>
+        <span class="stackline"><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><i title="SQL" style="background:#E38C00;">SQL</i><img title="scikit-learn" alt="scikit-learn" src="https://cdn.simpleicons.org/scikitlearn/F7931E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sk',title:this.title,style:'background:#F7931E'}))"><i title="LightGBM" style="background:#9CCCEE;">LGB</i><img title="FastAPI" alt="FastAPI" src="https://cdn.simpleicons.org/fastapi/009688" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Fa',title:this.title,style:'background:#009688'}))"><img title="Streamlit" alt="Streamlit" src="https://cdn.simpleicons.org/streamlit/FF4B4B" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'St',title:this.title,style:'background:#FF4B4B'}))"></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Credit risk &middot; Live app</span><span class="out">&#8599;</span></span>
           <h3>Credit Scoring Application</h3>
@@ -391,40 +385,40 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
 
       <a class="card" href="https://github.com/husainridwan/EnergiPredict" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">EP</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; Python &middot; Machine Learning &middot; FastAPI</span>
+        <span class="stackline"><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><img title="scikit-learn" alt="scikit-learn" src="https://cdn.simpleicons.org/scikitlearn/F7931E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sk',title:this.title,style:'background:#F7931E'}))"><i title="LightGBM" style="background:#9CCCEE;">LGB</i><img title="FastAPI" alt="FastAPI" src="https://cdn.simpleicons.org/fastapi/009688" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Fa',title:this.title,style:'background:#009688'}))"></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Energy &middot; Forecasting</span><span class="out">&#8599;</span></span>
           <h3>EnergiPredict &mdash; HVAC Consumption</h3>
-          <p>The demand side of the grid work: predicting cooling load in large university halls so that setting a temperature comes with a visible cost attached. Five models compared, and the stacked ensemble came out ahead.</p>
+          <p>Predicts cooling load in large university halls, so a temperature setting comes with its cost. Five models compared, and the stacked ensemble came out ahead.</p>
           <span class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">FastAPI</span></span>
         </span>
       </a>
 
       <a class="card" href="https://medium.com/@husainridwan/from-zillow-api-to-redshift-automating-a-data-pipeline-with-airflow-aws-5412355b2467" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">AF</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; Airflow &middot; Redshift &middot; Python</span>
+        <span class="stackline"><img title="Airflow" alt="Airflow" src="https://cdn.simpleicons.org/apacheairflow/EDE6D5" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Af',title:this.title,style:'background:#017CEE'}))"><i title="AWS" style="background:#FF9900;">AWS</i><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Data engineering &middot; Article</span><span class="out">&#8599;</span></span>
           <h3>Orchestrated ETL Pipeline</h3>
-          <p>Pulling property data from the Zillow API through to Redshift on a schedule, with Airflow handling the ordering, the retries and the backfills so nobody has to babysit a run.</p>
+          <p>Pulling property data from the Zillow API through to Redshift on a schedule, with Airflow handling order, retries and backfills.</p>
           <span class="tags"><span class="tag">Airflow</span><span class="tag">AWS</span><span class="tag">Python</span><span class="tag">ETL</span></span>
         </span>
       </a>
 
       <a class="card" href="https://github.com/husainridwan/fraud-detection-api-py" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">FD</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; Python &middot; Machine Learning &middot; FastAPI</span>
+        <span class="stackline"><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><img title="scikit-learn" alt="scikit-learn" src="https://cdn.simpleicons.org/scikitlearn/F7931E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sk',title:this.title,style:'background:#F7931E'}))"><img title="FastAPI" alt="FastAPI" src="https://cdn.simpleicons.org/fastapi/009688" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Fa',title:this.title,style:'background:#009688'}))"><img title="Docker" alt="Docker" src="https://cdn.simpleicons.org/docker/2496ED" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Dk',title:this.title,style:'background:#2496ED'}))"></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Fraud &middot; Served API</span><span class="out">&#8599;</span></span>
           <h3>Fraud Detection API</h3>
-          <p>Transaction scoring behind an HTTP endpoint, containerised and shipped through CI. The write-up includes the leakage checks I ran on the headline score, since a near-perfect result on fraud data usually means something is wrong.</p>
+          <p>Transaction scoring behind an HTTP endpoint, containerised and shipped through CI. The write-up includes the leakage checks I ran on the headline score.</p>
           <span class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">FastAPI</span><span class="tag">Docker</span></span>
         </span>
       </a>
 
       <a class="card" href="https://github.com/husainridwan/lagos-rent-predictor" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">LR</span><span class="dashes"><i></i><i></i><i></i></span></span>
-        <span class="stackline"><b>$</b> stack &middot; Python &middot; Machine Learning &middot; Pandas</span>
+        <span class="stackline"><img title="Python" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><img title="Pandas" alt="Pandas" src="https://cdn.simpleicons.org/pandas/E70488" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Pd',title:this.title,style:'background:#E70488'}))"><img title="scikit-learn" alt="scikit-learn" src="https://cdn.simpleicons.org/scikitlearn/F7931E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sk',title:this.title,style:'background:#F7931E'}))"><img title="TensorFlow" alt="TensorFlow" src="https://cdn.simpleicons.org/tensorflow/FF6F00" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'TF',title:this.title,style:'background:#FF6F00'}))"><img title="Flask" alt="Flask" src="https://cdn.simpleicons.org/flask/EDE6D5" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Fl',title:this.title,style:'background:#EDE6D5'}))"></span>
         <span class="card-bd">
           <span class="cat-row"><span class="cat">Machine learning</span><span class="out">&#8599;</span></span>
           <h3>Lagos Rent Predictor</h3>
@@ -440,39 +434,49 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
 <section id="skills" class="rise">
   <div class="wrap">
     <p class="slabel">Skills &amp; tools</p>
+    <h2 class="big" style="margin-bottom:30px;">Tech Stack</h2>
     <div class="skills-grid">
       <div>
-        <h3 class="sk-h">What I Excel At</h3>
-        <div class="excel">
-          <div class="ex"><div class="ex-top"><span class="ex-n">01</span><span class="ex-p">+</span></div><h4>Data Analysis</h4></div>
-          <div class="ex"><div class="ex-top"><span class="ex-n">02</span><span class="ex-p">+</span></div><h4>Dashboards &amp; BI</h4></div>
-          <div class="ex"><div class="ex-top"><span class="ex-n">03</span><span class="ex-p">+</span></div><h4>Data Storytelling</h4></div>
-          <div class="ex"><div class="ex-top"><span class="ex-n">04</span><span class="ex-p">+</span></div><h4>Analytics Engineering</h4></div>
-          <div class="ex"><div class="ex-top"><span class="ex-n">05</span><span class="ex-p">+</span></div><h4>SQL &amp; Data Pipelines</h4></div>
-          <div class="ex"><div class="ex-top"><span class="ex-n">06</span><span class="ex-p">+</span></div><h4>Machine Learning</h4></div>
+        <h3 class="sk-h">Languages and databases</h3>
+        <div class="stack">
+          <div class="chip"><i style="background:#E38C00;">SQL</i><span>SQL</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/python/3776AB" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',title:this.title,style:'background:#3776AB'}))"><span>Python</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/postgresql/7EA2FF" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Pg',title:this.title,style:'background:#4169E1'}))"><span>PostgreSQL</span></div>
+          <div class="chip"><i style="background:#6A9FB5;">GIS</i><span>PostGIS</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/duckdb/FFF000" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Dd',title:this.title,style:'background:#FFF000'}))"><span>DuckDB</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/supabase/3ECF8E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sb',title:this.title,style:'background:#3ECF8E'}))"><span>Supabase</span></div>
         </div>
       </div>
       <div>
-        <h3 class="sk-h">Tech Stack</h3>
+        <h3 class="sk-h">BI and analytics</h3>
         <div class="stack">
-          <div class="chip"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Py',style:'background:#3776AB;color:#EDE6D5'}))"><span>Python</span></div>
-          <div class="chip"><i style="background:#E38C00;">SQL</i><span>SQL</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Pg',style:'background:#336791;color:#EDE6D5'}))"><span>PostgreSQL</span></div>
-          <div class="chip"><img src="https://img.icons8.com/color/48/power-bi-2021.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'PBI',style:'background:#F2C811'}))"><span>Power BI</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/pandas/E70488" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Pd',style:'background:#150458;color:#EDE6D5'}))"><span>Pandas</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sk',style:'background:#F7931E'}))"><span>scikit-learn</span></div>
+          <div class="chip"><img alt="" src="https://img.icons8.com/color/48/power-bi-2021.png" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'PBI',title:this.title,style:'background:#F2C811'}))"><span>Power BI</span></div>
+          <div class="chip"><i style="background:#F2C811;">DAX</i><span>DAX</span></div>
+          <div class="chip"><img alt="" src="https://img.icons8.com/color/48/microsoft-excel-2019.png" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Xl',title:this.title,style:'background:#5FBF87'}))"><span>Excel</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/metabase/509EE3" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Mb',title:this.title,style:'background:#509EE3'}))"><span>Metabase</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/mixpanel/9D86FF" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Mx',title:this.title,style:'background:#9D86FF'}))"><span>Mixpanel</span></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="sk-h">Data engineering</h3>
+        <div class="stack">
+          <div class="chip"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27%23FF694B%27%3E%3Cpath%20d%3D%27M17.9004%209.3763a8.1488%208.1488%200%200%200-3.0421-3.1206l1.7708.8385a10.2874%2010.2874%200%200%201%203.74%203.0007l3.234-5.9295a2.8546%202.8546%200%200%200-.0611-2.9604C22.7566.0371%2021.2112-.3409%2019.9754.3327l-5.8749%203.2101a4.3612%204.3612%200%200%201-4.1761%200L4.1769.408a2.8545%202.8545%200%200%200-2.9592.0632c-1.1673.7853-1.5452%202.33-.8723%203.5655L3.55%209.9106a4.3612%204.3612%200%200%201%200%204.1772l-3.1272%205.743a2.86%202.86%200%200%200%20.085%202.9974c.794%201.1438%202.3225%201.5054%203.5448.8385l6.0581-3.3049a10.2877%2010.2877%200%200%201-3.0051-3.7454l-.8374-1.7708a8.148%208.148%200%200%200%203.1206%203.0421l10.5832%205.779c1.2213.666%202.7481.3055%203.5426-.8363a2.8699%202.8699%200%200%200%20.0796-3.0018L17.9004%209.3763zm3.3801-7.7351c.6022%200%201.0904.4882%201.0904%201.0904s-.4882%201.0904-1.0904%201.0904-1.0904-.4882-1.0904-1.0904.4882-1.0904%201.0904-1.0904zM2.7442%203.822c-.6022%200-1.0904-.4882-1.0904-1.0904s.4882-1.0904%201.0904-1.0904%201.0904.4882%201.0904%201.0904S3.3464%203.822%202.7442%203.822zm0%2018.5363c-.6022%200-1.0904-.4882-1.0904-1.0904%200-.6022.4882-1.0904%201.0904-1.0904s1.0904.4882%201.0904%201.0904c0%20.6022-.4882%201.0904-1.0904%201.0904zm10.3585-11.4489c-1.2008-.0035-2.177.9672-2.1805%202.1679a2.1738%202.1738%200%200%200%20.7052%201.6091c-1.4872-.2091-2.5234-1.5843-2.3142-3.0716.2091-1.4872%201.5843-2.5234%203.0716-2.3142a2.7194%202.7194%200%200%201%202.3142%202.3142%202.1623%202.1623%200%200%200-1.5963-.7054zm8.1778%2011.4489c-.6022%200-1.0904-.4882-1.0904-1.0904%200-.6022.4882-1.0904%201.0904-1.0904s1.0904.4882%201.0904%201.0904c0%20.6022-.4882%201.0904-1.0904%201.0904z%27/%3E%3C/svg%3E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'dbt',title:this.title,style:'background:#FF694B'}))"><span>dbt</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/apacheairflow/EDE6D5" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Af',title:this.title,style:'background:#017CEE'}))"><span>Airflow</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/prefect/EDE6D5" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Pf',title:this.title,style:'background:#EDE6D5'}))"><span>Prefect</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/githubactions/2088FF" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'GA',title:this.title,style:'background:#2088FF'}))"><span>GitHub Actions</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/docker/2496ED" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Dk',title:this.title,style:'background:#2496ED'}))"><span>Docker</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/git/F05032" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Git',title:this.title,style:'background:#F05032'}))"><span>Git</span></div>
+          <div class="chip"><i style="background:#FF9900;">AWS</i><span>AWS</span></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="sk-h">Modelling and apps</h3>
+        <div class="stack">
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/pandas/E70488" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Pd',title:this.title,style:'background:#E70488'}))"><span>Pandas</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/scikitlearn/F7931E" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sk',title:this.title,style:'background:#F7931E'}))"><span>scikit-learn</span></div>
           <div class="chip"><i style="background:#9CCCEE;">LGB</i><span>LightGBM</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Af',style:'background:#017CEE;color:#EDE6D5'}))"><span>Airflow</span></div>
-          <div class="chip"><img src="https://img.icons8.com/color/48/amazon-web-services.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'AWS',style:'background:#FF9900'}))"><span>AWS</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Sb',style:'background:#3ECF8E'}))"><span>Supabase</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Fa',style:'background:#009688;color:#EDE6D5'}))"><span>FastAPI</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'St',style:'background:#FF4B4B;color:#EDE6D5'}))"><span>Streamlit</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Dk',style:'background:#2496ED;color:#EDE6D5'}))"><span>Docker</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/git/F05032" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Git',style:'background:#F05032;color:#EDE6D5'}))"><span>Git</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/github/EDE6D5" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Gh',style:'background:#EDE6D5'}))"><span>GitHub</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/jupyter/F37626" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Jp',style:'background:#F37626'}))"><span>Jupyter</span></div>
-          <div class="chip"><img src="https://cdn.simpleicons.org/metabase/509EE3" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Mb',style:'background:#509EE3;color:#EDE6D5'}))"><span>Metabase</span></div>
-          <div class="chip"><img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Xl',style:'background:#217346;color:#EDE6D5'}))"><span>Excel</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/fastapi/009688" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'Fa',title:this.title,style:'background:#009688'}))"><span>FastAPI</span></div>
+          <div class="chip"><img alt="" src="https://cdn.simpleicons.org/streamlit/FF4B4B" onerror="this.replaceWith(Object.assign(document.createElement('i'),{textContent:'St',title:this.title,style:'background:#FF4B4B'}))"><span>Streamlit</span></div>
         </div>
       </div>
     </div>
@@ -483,9 +487,8 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
   <div class="wrap">
     <p class="slabel">Contact</p>
     <div class="contact-c">
-      <p class="kicker">Let's connect</p>
-      <h2>Let's Build Something</h2>
-      <p class="sub">I'm open to full-time analytics roles, freelance projects and collaborations. Happy to talk through a problem before you decide anything.</p>
+      <h2>Get in touch</h2>
+      <p class="sub">Data analyst and analytics engineering roles, freelance projects and collaborations.</p>
       <div class="btns">
         <a class="btn btn-gold" href="mailto:h.ridwan707@gmail.com">Send me an email</a>
         <a class="btn btn-ghost" href="https://linkedin.com/in/ridwanllah-husain" target="_blank" rel="noopener">LinkedIn</a>
@@ -511,7 +514,7 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
         <a href="https://github.com/husainridwan">GitHub</a>
       </div>
     </div>
-    <p class="foot-note">&copy; 2026 Ridwanllah Husain &middot; Lagos, Nigeria</p>
+    <p class="foot-note">&copy; 2027 Ridwanllah Husain &middot; Lagos, Nigeria</p>
   </div>
 </footer>
 

@@ -31,5 +31,5 @@ Nothing, more or less, and that's deliberate:
 ### Contact
 
 Ridwanllah Husain · Lagos, Nigeria
-[Gmail](h.ridwan707@gmail.com)
+[Gmail](mailto:h.ridwan707@gmail.com)
 [LinkedIn](https://linkedin.com/in/ridwanllah-husain)
