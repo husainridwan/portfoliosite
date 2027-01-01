@@ -144,6 +144,8 @@ h1 .l2{
 .proj-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px;}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;}
 .card{border:1px solid var(--border);border-radius:4px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;background:linear-gradient(160deg,var(--card-a),var(--card-b));transition:border-color .26s,transform .26s;}
+.card.wide{grid-column:1/-1;}
+.card.wide p{max-width:68em;}
 .card:hover{border-color:var(--gold-dim);transform:translateY(-3px);}
 .plate{display:flex;align-items:center;justify-content:space-between;padding:26px 22px;min-height:124px;background:linear-gradient(150deg,rgba(237,230,213,.045),transparent 60%);}
 .mono-mark{font-family:var(--serif);font-style:italic;font-weight:500;font-size:43px;color:var(--cream);line-height:1;}
@@ -353,6 +355,17 @@ footer{border-top:1px solid var(--border-soft);background:var(--bg-2);padding:44
       <a class="gold-link" href="https://github.com/husainridwan">All projects <span class="arw">&rarr;</span></a>
     </div>
     <div class="cards">
+
+      <a class="card wide" href="https://husainridwan.github.io/air-quality-court/" target="_blank" rel="noopener">
+        <span class="plate"><span class="mono-mark">AQ</span><span class="dashes"><i></i><i></i><i></i></span></span>
+        <span class="stackline"><b>$</b> stack &middot; Python &middot; DuckDB &middot; dbt &middot; GitHub Actions</span>
+        <span class="card-bd">
+          <span class="cat-row"><span class="cat">Data engineering &middot; Live site</span><span class="out">&#8599;</span></span>
+          <h3>Air Quality Court</h3>
+          <p>A daily pipeline that puts air pollution forecasts for 20 cities on trial against ground sensors. Bad readings are set aside with a reason, and the site only updates when the data tests pass. So far, repeating an earlier reading has come closer than the forecast.</p>
+          <span class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DuckDB</span><span class="tag">dbt</span><span class="tag">GitHub Actions</span></span>
+        </span>
+      </a>
 
       <a class="card" href="https://app.powerbi.com/view?r=eyJrIjoiMTgzNDBjZjAtMzhkOC00N2Y4LTg3OGQtMmIyODRjYjY4NTM2IiwidCI6ImFjYjY3YTYyLTRiOWQtNDhjZS04MmM0LTYyYjlmMjE2YjM5NyJ9" target="_blank" rel="noopener">
         <span class="plate"><span class="mono-mark">NG</span><span class="dashes"><i></i><i></i><i></i></span></span>
